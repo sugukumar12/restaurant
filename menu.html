@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meow Garden Restaurant</title>
+    <link rel="stylesheet" href="./menu.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+</head>
+<body>
+
+
+<header class="navbar-parent">
+    <div class="nav-child">
+      <a href="#  " class="logo">
+        <span class="logo-icon"><i class="fa-solid fa-paw"></i></span>
+        <span class="logo-text">Meow <span>Garden</span></span>
+      </a>
+
+      <!-- check box menu -->
+      <input type="checkbox" id="in-put" class="cbox">
+      <label for="in-put" class="in-lab" >
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </label>
+
+      <nav class="nav-menu">
+        <a href="./home.html" class="nav1">Home</a>
+        <a href="./about.html" class="nav1">About</a>
+        <a href="./menu.html" class="nav1">Menu</a>
+        <a href="./offers.html" class="nav1">Offers</a>
+        <a href="./gallery.html" class="nav1">Gallery</a>
+        <a href="./chefs.html" class="nav1">Chefs</a>
+        <a href="./reviews.html" class="nav1">Reviews</a>
+        <a href="./reservation.html" class="nav1 high">Reservation</a>
+        <a href="./contact.html" class="nav1">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+
+
+
+<!-- --------------------------Menu Section----- -->
+
+
+<section id="menu" class="menu-section">
+    <div class="section-container">
+      <div class="section-header text-center">
+        <span class="section-subtitle"><i class="fa-solid fa-bowl-food"></i> Delectable Offerings</span>
+        <h2 class="section-title">Our Masterpiece Menu</h2>
+        <p class="section-intro">
+          Immerse yourself in our distinct culinary chapters — handcrafted starters, hearty curries, crisp South Indian sensations, artisanal desserts, and refreshing beverages.
+        </p>
+      </div>
+
+      <!-- Menu Category Tabs (Pure CSS Radio based) -->
+      <div class="m-t-w">
+        <input type="radio" name="menu-filter" id="tab-all" checked>
+        <input type="radio" name="menu-filter" id="tab-starters">
+        <input type="radio" name="menu-filter" id="tab-main">
+        <input type="radio" name="menu-filter" id="tab-south">
+        <input type="radio" name="menu-filter" id="tab-desserts">
+        <input type="radio" name="menu-filter" id="tab-drinks">
+
+        <div class="t-c">
+          <label for="tab-all" class="tab-but"><i class="fa-solid fa-fire"></i> All Specials</label>
+          <label for="tab-starters" class="tab-but"><i class="fa-solid fa-bowl-rice"></i> Starters</label>
+          <label for="tab-main" class="tab-but"><i class="fa-solid fa-drumstick-bite"></i> Main Course</label>
+          <label for="tab-south" class="tab-but"><i class="fa-solid fa-seedling"></i> South Indian</label>
+          <label for="tab-desserts" class="tab-but"><i class="fa-solid fa-ice-cream"></i> Desserts</label>
+          <label for="tab-drinks" class="tab-but"><i class="fa-solid fa-martini-glass-citrus"></i> Drinks</label>
+        </div>
+
+        <div class="m-g">
+          <!-- STARTERS -->
+          <div class="m-c item-starters">
+            <div class="card-img-box">
+              <img src="images/starter_paneer_tikka.jpg" alt="Paneer Tikka Angara">
+              <span class="badge-spice spicy"><i class="fa-solid fa-pepper-hot"></i> Medium Spicy</span>
+              <span class="card-price">$14.99</span>
+            </div>
+            <div class="c-b">
+              <div class="card-header-row">
+                <h3 class="dish-title">Paneer Tikka Angara</h3>
+                <span class="veg-badge"><i class="fa-solid fa-circle"></i> Veg</span>
+              </div>
+              <p class="dish-desc">Char-grilled cottage cheese cubes infused with Kashmiri chili, hung curd, mustard oil, and bell peppers.</p>
+              <div class="card-footer-row">
+                <span class="dish-tag tag-purple">Clay Oven Tandoor</span>
+                <a href="./reservation.html" class="order-link">Order <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="m-c item-starters">
+            <div class="card-img-box">
+              <img src="images/starter_samosa.jpg" alt="Royal Samosa Chaat">
+              <span class="badge-spice mild"><i class="fa-solid fa-seedling"></i> Mild Tangy</span>
+              <span class="card-price">$9.99</span>
+            </div>
+            <div class="c-b">
+              <div class="card-header-row">
+                <h3 class="dish-title">Royal Samosa Chaat</h3>
+                <span class="veg-badge"><i class="fa-solid fa-circle"></i> Veg</span>
+              </div>
+              <p class="dish-desc">Golden crisp pastry crushed over spiced chickpeas, sweetened yoghurt, mint chutney, and tamarind glaze.</p>
+              <div class="card-footer-row">
+                <span class="dish-tag tag-orange">Street Delicacy</span>
+                <a href="./reservation.html" class="order-link">Order <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="m-c item-starters">
+            <div class="card-img-box">
+              <img src="images/starter_crispy_corn.jpg" alt="Spicy Crisp Pepper Corn">
+              <span class="badge-spice hot"><i class="fa-solid fa-fire"></i> Fiery</span>
+              <span class="card-price">$11.49</span>
+            </div>
+            <div class="c-b">
+              <div class="card-header-row">
+                <h3 class="dish-title">Spicy Crisp Pepper Corn</h3>
+                <span class="veg-badge"><i class="fa-solid fa-circle"></i> Veg</span>
+              </div>
+              <p class="dish-desc">Sweet corn kernels wok-tossed with shallots, crushed black peppercorns, scallions, and roasted cumin.</p>
+              <div class="card-footer-row">
+                <span class="dish-tag tag-teal">Chef's Crunchy Hit</span>
+                <a href="./reservation.html" class="order-link">Order <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- MAIN COURSE -->
+          <div class="m-c item-main">
+            <div class="card-img-box">
+              <img src="images/main_butter_chicken.jpg" alt="Old Delhi Butter Chicken">
+              <span class="badge-spice rich"><i class="fa-solid fa-crown"></i> Signature</span>
+              <span class="card-price">$19.99</span>
+            </div>
+            <div class="c-b">
+              <div class="card-header-row">
+                <h3 class="dish-title">Old Delhi Butter Chicken</h3>
+                <span class="nonveg-badge"><i class="fa-solid fa-circle"></i> Non-Veg</span>
+              </div>
+              <p class="dish-desc">Succulent tandoori chicken simmered in an indulgent, velvety tomato-butter gravy scented with dried fenugreek.</p>
+              <div class="card-footer-row">
+                <span class="dish-tag tag-red">All-Time Favourite</span>
+                <a href="./reservation.html" class="order-link">Order <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="m-c item-main">
+            <div class="card-img-box">
+              <img src="images/main_biryani.jpg" alt="Nawabi Dum Biryani">
+              <span class="badge-spice spicy"><i class="fa-solid fa-fire"></i> Aromatic</span>
+              <span class="card-price">$21.99</span>
+            </div>
+            <div class="c-b">
+              <div class="card-header-row">
+                <h3 class="dish-title">Nawabi Dum Biryani</h3>
+                <span class="nonveg-badge"><i class="fa-solid fa-circle"></i> Non-Veg</span>
+              </div>
+              <p class="dish-desc">Long-grain aged basmati rice cooked on slow flame (dum) with tender marinated meat, saffron strands, and fresh mint.</p>
+              <div class="card-footer-row">
+                <span class="dish-tag tag-purple">Hyderabadi Legacy</span>
+                <a href="./reservation.html" class="order-link">Order <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="m-c item-main">
+            <div class="card-img-box">
+              <img src="images/main_dal_makhani.jpg" alt="Dal Makhani Royale">
+              <span class="badge-spice mild"><i class="fa-solid fa-heart"></i> Slow Cooked</span>
+              <span class="card-price">$15.99</span>
+            </div>
+            <div class="c-b">
+              <div class="card-header-row">
+                <h3 class="dish-title">Dal Makhani Royale</h3>
+                <span class="veg-badge"><i class="fa-solid fa-circle"></i> Veg</span>
+              </div>
+              <p class="dish-desc">Whole black lentils and kidney beans slow-simmered for 24 hours with churned country butter and fresh dairy cream.</p>
+              <div class="card-footer-row">
+                <span class="dish-tag tag-yellow">Rich &amp; Creamy</span>
+                <a href="./reservation.html" class="order-link">Order <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- SOUTH INDIAN -->
+          <div class="m-c item-south">
+            <div class="card-img-box">
+              <img src="images/south_masala_dosa.jpg" alt="Mysore Masala Dosa">
+              <span class="badge-spice spicy"><i class="fa-solid fa-pepper-hot"></i> Crispy</span>
+              <span class="card-price">$12.99</span>
+            </div>
+            <div class="c-b">
+              <div class="card-header-row">
+                <h3 class="dish-title">Mysore Masala Dosa</h3>
+                <span class="veg-badge"><i class="fa-solid fa-circle"></i> Veg</span>
+              </div>
+              <p class="dish-desc">Fermented rice-lentil golden crepe lined with spicy red garlic chutney and loaded with spiced potato mash.</p>
+              <div class="card-footer-row">
+                <span class="dish-tag tag-orange">With 3 Chutneys</span>
+                <a href="./reservation.html" class="order-link">Order <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="m-c item-south">
+            <div class="card-img-box">
+              <img src="images/south_idli_vada.jpg" alt="Steamed Idli &amp; Medu Vada Combo">
+              <span class="badge-spice mild"><i class="fa-solid fa-seedling"></i> Traditional</span>
+              <span class="card-price">$10.99</span>
+            </div>
+            <div class="c-b">
+              <div class="card-header-row">
+                <h3 class="dish-title">Idli &amp; Medu Vada Platter</h3>
+                <span class="veg-badge"><i class="fa-solid fa-circle"></i> Veg</span>
+              </div>
+              <p class="dish-desc">Pillow-soft steamed idlis paired with crunchy golden lentil fritters, served with piping hot vegetable sambar.</p>
+              <div class="card-footer-row">
+                <span class="dish-tag tag-teal">South Classic</span>
+                <a href="./reservation.html" class="order-link">Order <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="m-c item-south">
+            <div class="card-img-box">
+              <img src="images/south_uttapam.jpg" alt="Pancharangi Onion Tomato Uttapam">
+              <span class="badge-spice mild"><i class="fa-solid fa-circle-check"></i> Wholesome</span>
+              <span class="card-price">$13.49</span>
+            </div>
+            <div class="c-b">
+              <div class="card-header-row">
+                <h3 class="dish-title">Pancharangi Uttapam</h3>
+                <span class="veg-badge"><i class="fa-solid fa-circle"></i> Veg</span>
+              </div>
+              <p class="dish-desc">Thick, fluffy savoury pancake generously topped with caramelized red onions, juicy tomatoes, cilantro, and green chilies.</p>
+              <div class="card-footer-row">
+                <span class="dish-tag tag-pink">Griddled in Pure Ghee</span>
+                <a href="./reservation.html" class="order-link">Order <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- DESSERTS -->
+          <div class="m-c item-desserts">
+            <div class="card-img-box">
+              <img src="images/dessert_gulab_jamun.jpg" alt="Shahi Gulab Jamun with Ice Cream">
+              <span class="badge-spice sweet"><i class="fa-solid fa-ice-cream"></i> Sweet Indulgence</span>
+              <span class="card-price">$8.99</span>
+            </div>
+            <div class="c-b">
+              <div class="card-header-row">
+                <h3 class="dish-title">Shahi Gulab Jamun</h3>
+                <span class="veg-badge"><i class="fa-solid fa-circle"></i> Veg</span>
+              </div>
+              <p class="dish-desc">Warm, melt-in-mouth reduced milk dumplings soaked in cardamom-infused saffron syrup, paired with vanilla bean gelato.</p>
+              <div class="card-footer-row">
+                <span class="dish-tag tag-purple">Chef's Sweet Masterpiece</span>
+                <a href="./reservation.html" class="order-link">Order <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="m-c item-desserts">
+            <div class="card-img-box">
+              <img src="images/dessert_kulfi.jpg" alt="Pista Malai Matka Kulfi">
+              <span class="badge-spice sweet"><i class="fa-solid fa-snowflake"></i> Frozen Treat</span>
+              <span class="card-price">$7.99</span>
+            </div>
+            <div class="c-b">
+              <div class="card-header-row">
+                <h3 class="dish-title">Pista Malai Kulfi</h3>
+                <span class="veg-badge"><i class="fa-solid fa-circle"></i> Veg</span>
+              </div>
+              <p class="dish-desc">Traditional dense Indian ice cream dense with reduced whole milk, toasted pistachios, almond slivers, and rose petals.</p>
+              <div class="card-footer-row">
+                <span class="dish-tag tag-orange">Royal Dessert</span>
+                <a href="./reservation.html" class="order-link">Order <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="m-c item-desserts">
+            <div class="card-img-box">
+              <img src="images/dessert_rasgulla.jpg" alt="Bengal Kesar Rasgulla">
+              <span class="badge-spice sweet"><i class="fa-solid fa-droplet"></i> Light &amp; Juicy</span>
+              <span class="card-price">$7.49</span>
+            </div>
+            <div class="c-b">
+              <div class="card-header-row">
+                <h3 class="dish-title">Bengal Kesar Rasgulla</h3>
+                <span class="veg-badge"><i class="fa-solid fa-circle"></i> Veg</span>
+              </div>
+              <p class="dish-desc">Spongy cottage cheese discs cooked in delicate light sugar nectar infused with Kashmiri saffron strands.</p>
+              <div class="card-footer-row">
+                <span class="dish-tag tag-teal">Traditional Sweet</span>
+                <a href="./reservation.html" class="order-link">Order <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- DRINKS -->
+          <div class="m-c item-drinks">
+            <div class="card-img-box">
+              <img src="images/drink_mango_lassi.jpg" alt="Alphonso Mango Lassi">
+              <span class="badge-spice drink"><i class="fa-solid fa-wine-bottle"></i> Chilled</span>
+              <span class="card-price">$6.49</span>
+            </div>
+            <div class="c-b">
+              <div class="card-header-row">
+                <h3 class="dish-title">Alphonso Mango Lassi</h3>
+                <span class="veg-badge"><i class="fa-solid fa-circle"></i> Veg</span>
+              </div>
+              <p class="dish-desc">Thick churned yoghurt blended with ripe Ratnagiri Alphonso mango pulp, green cardamom, and a hint of honey.</p>
+              <div class="card-footer-row">
+                <span class="dish-tag tag-yellow">Customer Favourite</span>
+                <a href="./reservation.html" class="order-link">Order <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="m-c item-drinks">
+            <div class="card-img-box">
+              <img src="images/drink_masala_chai.jpg" alt="Kulhad Masala Chai">
+              <span class="badge-spice hot"><i class="fa-solid fa-mug-hot"></i> Steaming Hot</span>
+              <span class="card-price">$4.99</span>
+            </div>
+            <div class="c-b">
+              <div class="card-header-row">
+                <h3 class="dish-title">Kulhad Masala Chai</h3>
+                <span class="veg-badge"><i class="fa-solid fa-circle"></i> Veg</span>
+              </div>
+              <p class="dish-desc">Assam CTC tea leaves brewed with crushed fresh ginger, cardamom pods, cinnamon bark, cloves, and whole milk.</p>
+              <div class="card-footer-row">
+                <span class="dish-tag tag-red">Authentic Clay Cup</span>
+                <a href="./reservation.html" class="order-link">Order <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="m-c item-drinks">
+            <div class="card-img-box">
+              <img src="images/drink_mint_mojito.jpg" alt="Spice Garden Mint Cooler">
+              <span class="badge-spice drink"><i class="fa-solid fa-glass-water"></i> Fizzy Refresh</span>
+              <span class="card-price">$6.99</span>
+            </div>
+            <div class="c-b">
+              <div class="card-header-row">
+                <h3 class="dish-title">Spice Mint Mojito</h3>
+                <span class="veg-badge"><i class="fa-solid fa-circle"></i> Veg</span>
+              </div>
+              <p class="dish-desc">Muddled fresh mint leaves, zesty lime wedges, chaat spice twist, and sparkling soda over crushed ice.</p>
+              <div class="card-footer-row">
+                <span class="dish-tag tag-teal">Zesty &amp; Cool</span>
+                <a href="./reservation.html" class="order-link">Order <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  
+<!-- ---------------------foooter-section -->
+
+
+  <footer class="footer-section">
+    <div class="footer-top">
+      <div class="section-container">
+        <div class="footer-grid">
+          <!-- Col 1: Brand Info -->
+          <div class="footer-col brand-col">
+            <a href="#home" class="footer-logo">
+              <span class="logo-icon"><i class="fa-solid fa-paw"></i></span>
+              <span class="logo-text">Meow <span>Garden</span></span>
+            </a>
+            <p class="footer-about">
+              Celebrating genuine warmth, heritage recipes, and colourful gastronomic excellence. Delivering unforgettable dining moments every single day.
+            </p>
+            <div class="social-links">
+              <a href="#home" class="social-icon facebook" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#home" class="social-icon instagram" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#home" class="social-icon twitter" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+              <a href="#home" class="social-icon youtube" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+              <a href="#home" class="social-icon tripadvisor" aria-label="TripAdvisor"><i class="fa-brands fa-tripadvisor"></i></a>
+            </div>
+          </div>
+
+          <!-- Col 2: Navigation Links -->
+          <div class="footer-col">
+            <h4 class="footer-heading">Quick Navigation</h4>
+            <ul class="footer-links">
+              <li><a href="./home.html"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
+              <li><a href="./about.html"><i class="fa-solid fa-chevron-right"></i> Our Story</a></li>
+              <li><a href="./menu.html"><i class="fa-solid fa-chevron-right"></i> Food Menu</a></li>
+              <li><a href="./offers.html"><i class="fa-solid fa-chevron-right"></i> Special Offers</a></li>
+              <li><a href="./gallery.html"><i class="fa-solid fa-chevron-right"></i> Food Gallery</a></li>
+            </ul>
+          </div>
+
+          <!-- Col 3: More Links -->
+          <div class="footer-col">
+            <h4 class="footer-heading">Customer Area</h4>
+            <ul class="footer-links">
+              <li><a href="./chefs.html"><i class="fa-solid fa-chevron-right"></i> Our Master Chefs</a></li>
+              <li><a href="./reviews.html"><i class="fa-solid fa-chevron-right"></i> Guest Reviews</a></li>
+              <li><a href="./reservation.html"><i class="fa-solid fa-chevron-right"></i> Table Reservation</a></li>
+              <li><a href="./contact.html"><i class="fa-solid fa-chevron-right"></i> Contact &amp; Hours</a></li>
+              <li><a href="./home.html"><i class="fa-solid fa-chevron-right"></i> Privacy &amp; Terms</a></li>
+            </ul>
+          </div>
+
+          <!-- Col 4: Newsletter -->
+          <div class="footer-col newsletter-col">
+            <h4 class="footer-heading">Spice Insider Club</h4>
+            <p>Subscribe to receive secret chef recipes, exclusive discounts, and invitations to tasting galas.</p>
+            <form class="newsletter-form" action="#home" method="get">
+              <input type="email" placeholder="Your email address" required>
+              <button type="submit" aria-label="Subscribe to newsletter"><i class="fa-solid fa-paper-plane"></i></button>
+            </form>
+            <span class="newsletter-note"><i class="fa-solid fa-lock"></i> We value your privacy. No spam ever.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="section-container footer-bottom-content">
+        <p>&copy; 2026 <strong>Meow Garden Restaurant</strong>. All Rights Reserved. Crafted with passion, flavor, and vibrant spices.</p>
+        <div class="footer-tags">
+          <span>Fresh Ingredients</span> • <span>Pure Spices</span> • <span>Royal Hospitality</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Scroll To Top Anchor Button -->
+  <a href="#home" class="scroll-top-btn" aria-label="Scroll to top of page">
+    <i class="fa-solid fa-arrow-up"></i>
+  </a>
+
+
+
+
+
+    
+</body>
+</html> 
